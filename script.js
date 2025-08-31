@@ -137,8 +137,10 @@ const translations = {
         
         // Pricing
         'pricing-individual-title': 'Индивидуальные занятия',
-        'pricing-oge-title': 'Мини-группа ОГЭ',
-        'pricing-ege-title': 'Мини-группа ЕГЭ',
+        'pricing-oge-title-1': 'Мини-группа',
+        'pricing-oge-title-2': 'ОГЭ',
+        'pricing-ege-title-1': 'Мини-группа',
+        'pricing-ege-title-2': 'ЕГЭ',
         'pricing-per-hour': '/час',
         'pricing-per-month': '/месяц',
         
@@ -173,10 +175,10 @@ const translations = {
         'pricing-intensive-title': 'Интенсивные курсы',
         'pricing-per-hour': '/час',
         'pricing-per-month': '/месяц',
-        'pricing-individual-1': 'Персональный подход',
+        'pricing-individual-1': 'Индивидуальный подход',
         'pricing-individual-2': 'Гибкое расписание',
-        'pricing-individual-3': 'Материалы включены',
-        'pricing-individual-4': 'Онлайн или офлайн',
+        'pricing-individual-3': 'Занятие – 60 минут',
+        'pricing-individual-4': 'Онлайн/оффлайн формат',
         'pricing-group-1': 'Группы до 4 человек',
         'pricing-group-2': 'Интерактивное обучение',
         'pricing-group-3': 'Доступная цена',
@@ -256,8 +258,8 @@ const translations = {
         'founder-story-3': 'За пять лет работы агентство выросло в команду из более чем 50 преподавателей, которые помогли сотням учеников достичь своих целей. Принципы качества, индивидуальности и результативности остаются неизменными с первого дня.',
         'founder-story-4': '"Образование - это не просто передача знаний, это искусство пробуждения любознательности и стремления к совершенству", - говорит Наталья.',
         'founder-achievement-1': 'Магистр педагогических наук',
-        'founder-achievement-2': 'Лауреат премии "Лучший педагог года"',
-        'founder-achievement-3': 'Более 1000 успешных выпускников',
+        'founder-achievement-2': 'Участница всероссийского конкурса «Педагогический дебют»',
+        'founder-achievement-3': 'Более 100 успешных выпускников',
         
         // Join Team Section
         'join-title': '🌟 Присоединяйтесь к команде <span class="brand-name">ПИФАГОРИУМ</span>',
@@ -491,8 +493,10 @@ const translations = {
         // Pricing
         'pricing-title': 'Terms of Cooperation',
         'pricing-individual-title': 'Individual Lessons',
-        'pricing-oge-title': 'OGE Mini-Group',
-        'pricing-ege-title': 'EGE Mini-Group',
+        'pricing-oge-title-1': 'Mini-Group',
+        'pricing-oge-title-2': 'OGE',
+        'pricing-ege-title-1': 'Mini-Group',
+        'pricing-ege-title-2': 'USE',
         'pricing-per-hour': '/hour',
         'pricing-per-month': '/month',
         'pricing-individual-1': 'Individual approach',
@@ -547,8 +551,8 @@ const translations = {
         'founder-story-3': 'Over five years of work, the agency has grown into a team of more than 50 teachers who have helped hundreds of students achieve their goals. The principles of quality, individuality and effectiveness remain unchanged from day one.',
         'founder-story-4': '"Education is not just the transfer of knowledge, it is the art of awakening curiosity and striving for excellence," says Natalya.',
         'founder-achievement-1': 'Master of Pedagogical Sciences',
-        'founder-achievement-2': 'Winner of "Best Teacher of the Year" award',
-        'founder-achievement-3': 'More than 1000 successful graduates',
+        'founder-achievement-2': 'Participant of the All-Russian competition "Pedagogical Debut"',
+        'founder-achievement-3': 'More than 100 successful graduates',
         
         // Join Team Section
         'join-title': '🌟 Join the <span class="brand-name">PIFAGORIUM</span> team',

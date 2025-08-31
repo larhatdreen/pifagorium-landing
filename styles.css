@@ -1362,14 +1362,20 @@ body {
     transform: scale(1.05) translateY(-10px);
 }
 
-.pricing-header h3 {
+.pricing-header h3, .pricing-title-container span {
     font-family: 'Inter', sans-serif;
     font-size: 1.6rem;
     font-weight: 800;
-    margin-bottom: 25px;
     color: white;
     text-transform: uppercase;
     letter-spacing: 1px;
+}
+
+.pricing-title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
 }
 
 .price {
@@ -2187,7 +2193,7 @@ body {
 }
 
 .founder-name {
-    color: var(--neon-green);
+    color: var(--marble-white);
     font-size: 2.5rem;
     margin-bottom: 1rem;
     text-align: center;
