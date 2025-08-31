@@ -1624,6 +1624,25 @@ body {
     line-height: 1.6;
 }
 
+.contact-info {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-info p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.contact-info p:last-child {
+    margin-bottom: 0;
+}
+
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -2165,6 +2184,14 @@ body {
     margin-bottom: 35px;
     text-transform: uppercase;
     letter-spacing: 1px;
+}
+
+.founder-name {
+    color: var(--neon-green);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-family: 'Unbounded', Arial, sans-serif;
 }
 
 .founder-story p {
@@ -3099,9 +3126,27 @@ body {
         padding: 6px 12px;
         font-size: 0.85rem;
     }
+    
+    .contact-info {
+        padding: 18px;
+        margin-bottom: 25px;
+    }
+    
+    .contact-info p {
+        font-size: 1.05rem;
+    }
 }
 
 @media (max-width: 800px) {
+    .contact-info {
+        padding: 16px;
+        margin-bottom: 22px;
+    }
+    
+    .contact-info p {
+        font-size: 1rem;
+    }
+    
     .footer-content {
         flex-direction: column-reverse;
         gap: 40px;
@@ -3487,6 +3532,15 @@ body {
     }
     
     .contact-form-container .form-subtitle {
+        font-size: 1rem;
+    }
+    
+    .contact-info {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .contact-info p {
         font-size: 1rem;
     }
     
