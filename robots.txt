@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://pifagorium.ru/sitemap.xml
+
+# Основные страницы для индексации
+Allow: /index.html
+Allow: /assets/
+
+# Запрещаем индексацию служебных файлов
+Disallow: /package.json
+Disallow: /telegram-bot.js
+Disallow: /node_modules/
+Disallow: /*.md$
+
+# Разрешаем поисковым ботам
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yandexbot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
