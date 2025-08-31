@@ -3,6 +3,7 @@ const translations = {
     ru: {
         // Navigation
         'logo': 'ПИФАГОРИУМ',
+        'logo-alt': 'ПИФАГОРИУМ - Репетиторы в Новокузнецке',
         'nav-home': 'Главная',
         'nav-advantages': 'Преимущества',
         'nav-subjects': 'Направления',
@@ -11,21 +12,21 @@ const translations = {
         
         // Hero section
         'hero-title': 'Добро пожаловать в<br><span class="accent">ПИФАГОРИУМ</span>',
-        'hero-subtitle': 'Агентство репетиторства нового поколения с инновационными методами обучения',
+        'hero-subtitle': 'Репетиторское агентство нового поколения с инновационными методами обучения',
         'hero-cta': '🚀 Начать обучение',
         'stat-students': 'Учеников',
         'stat-teachers': 'Преподавателей',
         'stat-years': 'Лет опыта',
         
         // Advantages
-        'advantages-title': 'Преимущества сотрудничества',
+        'advantages-title': 'Мы научим тебя любить учиться',
         'advantage-1-title': 'Опытные преподаватели',
         'advantage-1-desc': 'Наши репетиторы - это профессионалы с многолетним опытом и проверенными результатами',
         'advantage-2-title': 'Индивидуальный подход',
         'advantage-2-desc': 'Каждая программа адаптируется под потребности и цели конкретного ученика',
         'advantage-3-title': 'Гарантированный результат',
         'advantage-3-desc': 'Мы гарантируем улучшение знаний и повышение успеваемости наших учеников',
-        'advantage-4-title': 'Гибкое расписание',
+        'advantage-4-title': 'Гибкий график',
         'advantage-4-desc': 'Занятия проводятся в удобное для вас время, включая выходные и вечерние часы',
         'advantage-5-title': 'Онлайн и офлайн',
         'advantage-5-desc': 'Выберите формат обучения: очно или дистанционно через современные платформы',
@@ -205,6 +206,16 @@ const translations = {
         'benefit-2': 'Персональный план обучения',
         'benefit-3': 'Гарантия результата или возврат денег',
         'benefit-4': 'Первое занятие со скидкой 50%',
+        
+        // Form validation errors
+        'error-name-short': 'Имя должно содержать минимум 2 символа',
+        'error-name-long': 'Имя не может быть длиннее 48 символов',
+        'error-phone-empty': 'Введите номер телефона',
+        'error-phone-incomplete': 'Введите полный номер телефона',
+        'error-phone-format': 'Формат: +7 (999) 123-45-67',
+        'error-subject-empty': 'Выберите предмет для изучения',
+        'error-message-long': 'Дополнительная информация не может быть длиннее 150 символов',
+        
         'all-rights-reserved': 'Все права защищены',
 
         // Footer
@@ -217,6 +228,7 @@ const translations = {
     en: {
         // Navigation
         'logo': 'PIFAGORIUM',
+        'logo-alt': 'PIFAGORIUM - Tutors in Novokuznetsk',
         'nav-home': 'Home',
         'nav-advantages': 'Advantages',
         'nav-subjects': 'Subjects',
@@ -225,8 +237,8 @@ const translations = {
         
         // Hero section
         'hero-title': 'Welcome to<br><span class="accent brand-name">PIFAGORIUM</span>',
-        'hero-subtitle': 'The best tutoring agency in Novokuznetsk. EGE and OGE preparation with guaranteed results',
-        'hero-cta': 'Apply Now',
+        'hero-subtitle': 'Next-generation tutoring agency with innovative learning methods',
+        'hero-cta': '🚀 Start Learning',
         'stat-students': 'Satisfied Students',
         'stat-teachers': 'Experienced Teachers', 
         'stat-years': 'Years of Successful Work',
@@ -246,7 +258,7 @@ const translations = {
         'inspiration-text-3': '"Tell me and I will forget, show me and I will remember, let me do and I will understand." This ancient principle is the basis of our methodology. We don\'t just teach, we inspire independent discoveries.',
         
         // Advantages
-        'advantages-title': 'Advantages of Cooperation',
+        'advantages-title': 'We will teach you to love learning',
         'advantage-1-title': 'Experienced Teachers',
         'advantage-1-desc': 'Our tutors are professionals with years of experience and proven results',
         'advantage-2-title': 'Individual Approach',
@@ -277,6 +289,9 @@ const translations = {
         'biology-title': 'Biology Teachers',
         'russian-title': 'Russian Language Teachers',
         'english-title': 'English Language Teachers',
+        'informatics-title': 'Informatics Teachers',
+        'literature-title': 'Literature Teachers',
+        'elementary-title': 'Elementary Classes Teachers',
         
         // Pricing
         'pricing-title': 'Terms of Cooperation',
@@ -407,11 +422,20 @@ const translations = {
         'privacy-form-data': 'When filling out forms on the site, you will be asked for personal information such as name, phone number, email',
         'privacy-voluntary-provision': 'Providing such information in response to a request is done by you exclusively voluntarily',
         'privacy-usage-purpose': 'The information you provide is used to provide you with the services that you yourself request',
-                'privacy-accept': 'Understood',
+        'privacy-accept': 'Understood',
         'benefit-1': 'Free consultation and testing',
         'benefit-2': 'Personal learning plan',
         'benefit-3': 'Result guarantee or money back',
         'benefit-4': 'First lesson with 50% discount',
+        
+        // Form validation errors
+        'error-name-short': 'Name must contain at least 2 characters',
+        'error-name-long': 'Name cannot be longer than 48 characters',
+        'error-phone-empty': 'Enter phone number',
+        'error-phone-incomplete': 'Enter complete phone number',
+        'error-phone-format': 'Format: +7 (999) 123-45-67',
+        'error-subject-empty': 'Select a subject to study',
+        'error-message-long': 'Additional information cannot be longer than 150 characters',
         
         // Footer
         'footer-contact-title': 'Join our educational family:',
@@ -477,6 +501,14 @@ function switchLanguage(lang) {
         }
     });
     
+    // Update alt attributes
+    document.querySelectorAll('[data-alt]').forEach(element => {
+        const key = element.getAttribute('data-alt');
+        if (translations[lang] && translations[lang][key]) {
+            element.alt = translations[lang][key];
+        }
+    });
+    
     // Update document language
     document.documentElement.lang = lang;
 }
@@ -525,10 +557,183 @@ function scrollToSection(sectionId) {
     }
 }
 
-// Form submission functionality
+// Form validation and submission functionality
+function validateForm() {
+    let isValid = true;
+    
+    // Clear all previous errors
+    clearAllErrors();
+    
+    // Validate name
+    const name = document.getElementById('name').value.trim();
+    if (name.length < 2) {
+        showError('name-error', translations[currentLang]['error-name-short']);
+        isValid = false;
+    } else if (name.length > 48) {
+        showError('name-error', translations[currentLang]['error-name-long']);
+        isValid = false;
+    }
+    
+    // Validate phone
+    const phone = document.getElementById('phone').value.trim();
+    if (!phone) {
+        showError('phone-error', translations[currentLang]['error-phone-empty']);
+        isValid = false;
+    } else if (phone.length < 18) {
+        showError('phone-error', translations[currentLang]['error-phone-incomplete']);
+        isValid = false;
+    } else if (!/^\+7\s?\(\d{3}\)\s?\d{3}-\d{2}-\d{2}$/.test(phone)) {
+        showError('phone-error', translations[currentLang]['error-phone-format']);
+        isValid = false;
+    }
+    
+    // Validate subject
+    const subject = document.getElementById('subject').value;
+    if (!subject) {
+        showError('subject-error', translations[currentLang]['error-subject-empty']);
+        isValid = false;
+    }
+    
+    // Validate message (optional but check length if provided)
+    const message = document.getElementById('message').value.trim();
+    if (message && message.length > 150) {
+        showError('message-error', translations[currentLang]['error-message-long']);
+        isValid = false;
+    }
+    
+    return isValid;
+}
+
+function showError(elementId, message) {
+    const errorElement = document.getElementById(elementId);
+    if (errorElement) {
+        errorElement.textContent = message;
+        errorElement.classList.add('show');
+    }
+}
+
+function clearAllErrors() {
+    const errorElements = document.querySelectorAll('.error-message');
+    errorElements.forEach(element => {
+        element.classList.remove('show');
+        element.textContent = '';
+    });
+}
+
+function clearErrorOnFocus(inputId) {
+    const input = document.getElementById(inputId);
+    const errorElement = document.getElementById(inputId.replace('name', 'name-error').replace('phone', 'phone-error').replace('subject', 'subject-error').replace('message', 'message-error'));
+    
+    if (input && errorElement) {
+        // Очищаем ошибку при фокусе
+        input.addEventListener('focus', () => {
+            errorElement.classList.remove('show');
+        });
+        
+        // Валидируем при потере фокуса
+        input.addEventListener('blur', () => {
+            validateField(inputId);
+        });
+    }
+}
+
+function validateField(fieldId) {
+    const input = document.getElementById(fieldId);
+    const value = input.value.trim();
+    
+    switch(fieldId) {
+        case 'name':
+            if (value.length < 2) {
+                showError('name-error', translations[currentLang]['error-name-short']);
+            } else if (value.length > 48) {
+                showError('name-error', translations[currentLang]['error-name-long']);
+            }
+            break;
+            
+        case 'phone':
+            if (!value) {
+                showError('phone-error', translations[currentLang]['error-phone-empty']);
+            } else if (value.length < 18) {
+                showError('phone-error', translations[currentLang]['error-phone-incomplete']);
+            } else if (!/^\+7\s?\(\d{3}\)\s?\d{3}-\d{2}-\d{2}$/.test(value)) {
+                showError('phone-error', translations[currentLang]['error-phone-format']);
+            }
+            break;
+            
+        case 'subject':
+            if (!value) {
+                showError('subject-error', translations[currentLang]['error-subject-empty']);
+            }
+            break;
+            
+        case 'message':
+            if (value && value.length > 150) {
+                showError('message-error', translations[currentLang]['error-message-long']);
+            }
+            break;
+    }
+}
+
+function formatPhoneNumber(input) {
+    let value = input.value.replace(/\D/g, '');
+    
+    // Если номер начинается не с 7 или 8, добавляем 7
+    if (value.length > 0 && value[0] !== '7' && value[0] !== '8') {
+        value = '7' + value;
+    }
+    
+    // Убираем первую цифру если это 8, заменяем на 7
+    if (value.length > 0 && value[0] === '8') {
+        value = '7' + value.substring(1);
+    }
+    
+    // Форматируем номер
+    if (value.length === 0) {
+        input.value = '';
+    } else if (value.length <= 1) {
+        input.value = '+7 (';
+    } else if (value.length <= 4) {
+        input.value = `+7 (${value.substring(1, 4)}`;
+    } else if (value.length <= 7) {
+        input.value = `+7 (${value.substring(1, 4)}) ${value.substring(4, 7)}`;
+    } else if (value.length <= 9) {
+        input.value = `+7 (${value.substring(1, 4)}) ${value.substring(4, 7)}-${value.substring(7, 9)}`;
+    } else if (value.length <= 11) {
+        input.value = `+7 (${value.substring(1, 4)}) ${value.substring(4, 7)}-${value.substring(7, 9)}-${value.substring(9, 11)}`;
+    } else {
+        // Обрезаем до 11 цифр
+        value = value.substring(0, 11);
+        input.value = `+7 (${value.substring(1, 4)}) ${value.substring(4, 7)}-${value.substring(7, 9)}-${value.substring(9, 11)}`;
+    }
+}
+
+function updateCharCounter() {
+    const message = document.getElementById('message');
+    const counter = document.getElementById('char-counter');
+    if (message && counter) {
+        const currentLength = message.value.length;
+        counter.textContent = `${currentLength}/150`;
+        
+        if (currentLength > 140) {
+            counter.style.color = '#ff6b6b';
+        } else if (currentLength > 120) {
+            counter.style.color = '#ffa726';
+        } else {
+            counter.style.color = 'rgba(255, 255, 255, 0.6)';
+        }
+    }
+}
+
+
+
 async function submitForm(formData) {
     const submitBtn = document.querySelector('.submit-btn');
     const originalText = submitBtn.textContent;
+    
+    // Validate form before submission
+    if (!validateForm()) {
+        return;
+    }
     
     // Отслеживание события отправки формы
     if (typeof gtag !== 'undefined') {
@@ -539,17 +744,18 @@ async function submitForm(formData) {
         });
     }
     
-    // if (typeof ym !== 'undefined') {
-    //     ym(YOUR_YANDEX_METRIKA_ID, 'reachGoal', 'form_submit');
-    // }
+    // Отслеживание события в Яндекс.Метрике
+    if (typeof ym !== 'undefined') {
+        ym(12345678, 'reachGoal', 'form_submit');
+    }
     
     submitBtn.textContent = currentLang === 'ru' ? 'Отправляется...' : 'Sending...';
     submitBtn.disabled = true;
     
     try {
         // Отправляем данные через Telegram Bot API напрямую
-        const botToken = '8302817143:AAHQq8Dl8fQaTMayumWPnaLo52Ws98_F9hw'; // Замените на ваш токен
-        const chatId = '492999470'; // Замените на ваш ID
+        const botToken = '8302817143:AAHQq8Dl8fQaTMayumWPnaLo52Ws98_F9hw';
+        const chatId = '492999470';
         
         const message = `
 🎓 НОВАЯ ЗАЯВКА С САЙТА ПИФАГОРИУМ!
@@ -558,7 +764,7 @@ async function submitForm(formData) {
 📞 Телефон: ${formData.phone}
 📚 Предмет: ${formData.subject}
 💬 Сообщение: ${formData.message || 'Не указано'}
-🌐 Язык: ${currentLang === 'en' ? 'English' : 'Русский'}
+🌐 Язык: ${currentLang === 'ru' ? 'Русский' : 'English'}
 
 ⏰ Время: ${new Date().toLocaleString('ru-RU')}
         `;
@@ -584,6 +790,8 @@ async function submitForm(formData) {
             
             // Сбрасываем форму
             contactForm.reset();
+            clearAllErrors();
+            updateCharCounter();
         } else {
             throw new Error('Ошибка отправки');
         }
@@ -604,6 +812,8 @@ async function submitForm(formData) {
             ? 'Заявка сохранена! Мы свяжемся с вами в ближайшее время.' 
             : 'Application saved! We will contact you shortly.');
         contactForm.reset();
+        clearAllErrors();
+        updateCharCounter();
     } finally {
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;
@@ -698,7 +908,12 @@ function init() {
             const formData = new FormData(contactForm);
             const data = Object.fromEntries(formData.entries());
             
-            submitForm(data);
+            // Валидируем форму перед отправкой
+            if (validateForm()) {
+                submitForm(data);
+            } else {
+                console.log('Form validation failed');
+            }
         });
     }
     
@@ -748,6 +963,37 @@ function init() {
     
     // Initialize FAQ
     initFAQ();
+    
+    // Initialize form validation
+    const nameInput = document.getElementById('name');
+    const phoneInput = document.getElementById('phone');
+    const messageInput = document.getElementById('message');
+
+    if (nameInput) {
+        clearErrorOnFocus('name');
+    }
+
+    if (phoneInput) {
+        clearErrorOnFocus('phone');
+        phoneInput.addEventListener('input', (e) => formatPhoneNumber(e.target));
+        phoneInput.addEventListener('focus', () => {
+            if (!phoneInput.value) {
+                phoneInput.value = '+7 (';
+            }
+        });
+        phoneInput.addEventListener('blur', () => {
+            // Если поле пустое или неполное, очищаем
+            if (!phoneInput.value || phoneInput.value === '+7 (' || phoneInput.value.length < 18) {
+                phoneInput.value = '';
+            }
+        });
+    }
+
+    if (messageInput) {
+        clearErrorOnFocus('message');
+        messageInput.addEventListener('input', updateCharCounter);
+        updateCharCounter(); // Initial counter
+    }
 }
 
 // Telegram Bot Integration (placeholder)
@@ -805,7 +1051,7 @@ function initYandexMap() {
                         <p style="margin-bottom: 8px; color: #fff; font-weight: 500;"><strong>📍 Адрес:</strong> пр. Металлургов, 21, 3 этаж</p>
                         <p style="margin-bottom: 8px; color: #fff; font-weight: 500;"><strong>📞 Телефон:</strong> +7 (913) 304-14-41</p>
                         <p style="margin-bottom: 8px; color: #fff; font-weight: 500;"><strong>💬 Telegram:</strong> @platonovateacher</p>
-                        <p style="color: #8A2BE2; font-weight: 600; margin: 0; text-align: center; margin-top: 10px;">✨ Агентство репетиторства ✨</p>
+                        <p style="color: #8A2BE2; font-weight: 600; margin: 0; text-align: center; margin-top: 10px;">✨ Репетиторское агентство ✨</p>
                     </div>
                 `
             }, {
